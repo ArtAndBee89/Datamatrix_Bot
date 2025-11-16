@@ -1,0 +1,7 @@
+aiogram==2.25.2
+nest_asyncio
+pylibdmtx
+Pillow==11.0.0
+PyMuPDF==1.25.0
+opencv-python==4.10.0.82
+setuptools==75.6.0
